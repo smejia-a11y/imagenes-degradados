@@ -1,0 +1,22 @@
+section{
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;   
+   
+}
+.imagen1{
+    
+    background-image: url("https://images.pexels.com/photos/2775196/pexels-photo-2775196.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+    
+}
+.imagen2{
+    background-image: url("https://images.pexels.com/photos/2693529/pexels-photo-2693529.jpeg?cs=srgb&dl=pexels-aarti-vijay-1207504-2693529.jpg&fm=jpg");
+}
+.imagen3{
+    background-image: url("https://images.pexels.com/photos/1144176/pexels-photo-1144176.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+}
+.imagen4{
+    background-image: url("https://images.pexels.com/photos/189349/pexels-photo-189349.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+}
